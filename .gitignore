@@ -1,0 +1,63 @@
+# --- CMake / GCC firmware build output ---
+/diancar_v13/build/
+cmake-build-*/
+CMakeCache.txt
+CMakeFiles/
+compile_commands.json
+*.ninja
+.ninja_deps
+.ninja_log
+
+# --- Keil MDK generated output and per-user settings ---
+*.uvguix.*
+*.uvoptx
+*.uvprojx.bak
+**/MDK-ARM/*/*.o
+**/MDK-ARM/*/*.d
+**/MDK-ARM/*/*.crf
+**/MDK-ARM/*/*.axf
+**/MDK-ARM/*/*.hex
+**/MDK-ARM/*/*.bin
+**/MDK-ARM/*/*.map
+**/MDK-ARM/*/*.sct
+**/MDK-ARM/*/*.lnp
+**/MDK-ARM/*/*.htm
+**/MDK-ARM/*/*.iex
+**/MDK-ARM/*/*.dep
+**/MDK-ARM/*/*.Bak
+**/MDK-ARM/startup_*.lst
+**/MDK-ARM/uv4.log*
+
+# --- IDE and local settings ---
+.vscode/
+.settings/
+.idea/
+*.log
+*.swp
+*~
+.DS_Store
+Thumbs.db
+
+# --- ROS 2 / Python build output ---
+/lubancat4_host/build/
+/lubancat4_host/install/
+/lubancat4_host/log/
+**/__pycache__/
+*.py[cod]
+*.egg-info/
+.pytest_cache/
+.coverage
+htmlcov/
+
+# --- Runtime maps and local archives ---
+/lubancat4_host/maps/*.db
+/lubancat4_host/maps/*.db.back
+/lubancat4_host/maps/*.pgm
+/lubancat4_host/maps/*.yaml
+*.tar.gz
+*.zip
+
+# --- Local toolchain / deployment env files ---
+.env
+.venv/
+venv/
